@@ -1,1 +1,2 @@
 Min CGPA: 6.0
+Rule: CGPA >= 6.0 and backlogs == 0
