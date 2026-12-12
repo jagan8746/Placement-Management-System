@@ -21,3 +21,4 @@ Record line 16
 Record line 17
 Record line 18
 Backlogs: none
+Bug fix: validate email format
