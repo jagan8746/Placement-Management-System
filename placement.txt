@@ -1,3 +1,4 @@
 PLACEMENT MODULE
 Application form field: Phone number accepts 10 digits
 Drive date: 2027-01-15
+Eligibility rule: minimum CGPA 2.0 (WRONG)
