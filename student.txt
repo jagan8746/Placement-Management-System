@@ -8,7 +8,7 @@ Record line 5
 Record line 6
 Record line 7
 Record line 8
-Eligibility: pending
+Eligibility: ELIGIBLE
 Record line 9
 Record line 10
 Record line 11
