@@ -1,3 +1,4 @@
 COMPANY MODULE
 Company: Acme Tech
 Role: Software Engineer
+Contact: placement@college.example
