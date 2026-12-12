@@ -1,5 +1,5 @@
 STUDENT MODULE
-Contact: not provided
+Contact: 9876543210
 Record line 1
 Record line 2
 Record line 3
@@ -16,7 +16,7 @@ Record line 12
 Record line 13
 Record line 14
 Record line 15
-CGPA: 0.0
+CGPA: 8.4
 Record line 16
 Record line 17
 Record line 18
