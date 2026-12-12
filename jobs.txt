@@ -1,0 +1,1 @@
+Job fields: title, salary, location
