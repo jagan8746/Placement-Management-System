@@ -1,1 +1,2 @@
 Statuses: applied, shortlisted, selected
+Status flow: applied->shortlisted->selected
