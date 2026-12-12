@@ -1,3 +1,3 @@
 # Placement Management System
 A college placement platform.
-Status: Initial setup
+Status: Company and job posting module done (Dev 2)
